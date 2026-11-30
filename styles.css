@@ -1,0 +1,86 @@
+/* PERIHELION COUNTDOWN */
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: radial-gradient(circle, #541500, #160500 45%, #000000 80%);
+    color: #ffcc33;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+h1 {
+    font-size: 5rem;
+    color: #ff5e00;
+    letter-spacing: 8px;
+    text-shadow: 0 0 10px #ff5e00,
+        0 0 25px #ff0000;
+}
+
+h2 {
+    color: #ffcc33;
+    letter-spacing: 3px;
+}
+
+#countdown {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 50px;
+    flex-wrap: wrap;
+}
+
+.time-box {
+    width: 150px;
+    padding: 25px;
+    background: #160500;
+    border: 2px solid #ff5e00;
+    border-radius: 10px;
+    box-shadow: 0 0 20px #ff3300;
+}
+
+.time-box span {
+    display: block;
+    font-size: 3rem;
+    font-weight: bold;
+    color: white;
+}
+
+.time-box p {
+    color: #ff9900;
+    letter-spacing: 2px;
+}
+
+.fa {
+    padding: 20px;
+    font-size: 30px;
+    width: 50px;
+    text-align: center;
+    text-decoration: none;
+}
+
+.social-menu {
+    display: flex;
+    list-style-type: none;
+    margin: 5px 20px;
+}
+
+.fa-github {
+    background: #00aff0;
+    color: white;
+}
+
+.fa-linkedin {
+    background: #007bb5;
+    color: white;
+}
+
+.fa-twitter {
+    background: #55ACEE;
+    color: white;
+}
+
+.fa-instagram {
+    background: #125688;
+    color: white;
+}

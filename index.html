@@ -1,0 +1,66 @@
+<html>
+
+<head>
+    <title>Perihelion Countdown</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <h1>PERIHELION</h1>
+    <h2>EARTH IS FALLING TOWARD THE SUN</h2>
+
+    <div id="countdown">
+
+        <div class="time-box">
+            <span id="days">0</span>
+            <p>DAYS</p>
+        </div>
+
+        <div class="time-box">
+            <span id="hours">0</span>
+            <p>HOURS</p>
+        </div>
+
+        <div class="time-box">
+            <span id="minutes">0</span>
+            <p>MINUTES</p>
+        </div>
+
+        <div class="time-box">
+            <span id="seconds">0</span>
+            <p>SECONDS</p>
+        </div>
+
+    </div>
+
+    <p>UNTIL EARTH REACHES PERIHELION</p>
+    <p>JANUARY 3, 2027</p>
+
+    <script>
+        const perihelion = new Date("2027-01-03T02:33:00Z");
+
+        function updateCountdown() {
+
+            const now = new Date();
+            const distance = perihelion - now;
+
+            const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((distance / (1000 * 60 * 60)) % 24);
+            const minutes = Math.floor((distance / (1000 * 60)) % 60);
+            const seconds = Math.floor((distance / 1000) % 60);
+
+            document.getElementById("days").innerHTML = days;
+            document.getElementById("hours").innerHTML = hours;
+            document.getElementById("minutes").innerHTML = minutes;
+            document.getElementById("seconds").innerHTML = seconds;
+        }
+
+        updateCountdown();
+        setInterval(updateCountdown, 1000);
+
+    </script>
+
+</body>
+
+</html>
